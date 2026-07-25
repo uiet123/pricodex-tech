@@ -1,0 +1,286 @@
+.contact-section {
+  padding: 100px 0;
+  position: relative;
+  background: var(--bg-darker);
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.contact-glow-1 {
+  position: absolute;
+  top: 10%;
+  left: -10%;
+  width: 400px;
+  height: 400px;
+  background: var(--primary);
+  filter: blur(150px);
+  opacity: 0.15;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.contact-glow-2 {
+  position: absolute;
+  bottom: -10%;
+  right: -10%;
+  width: 500px;
+  height: 500px;
+  background: #007bff;
+  filter: blur(150px);
+  opacity: 0.1;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.contact-info .text-left {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.contact-subtitle {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 90%;
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-method-card {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+  text-decoration: none;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-method-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 162, 255, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 162, 255, 0.1);
+}
+
+.method-icon-wrapper {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: rgba(0, 162, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.method-icon-wrapper.whatsapp {
+  background: rgba(37, 211, 102, 0.1);
+  color: #25d366;
+}
+
+.contact-method-card:hover .method-icon-wrapper {
+  background: var(--primary);
+  color: var(--bg-dark);
+}
+
+.contact-method-card:hover .method-icon-wrapper.whatsapp {
+  background: #25d366;
+  color: #fff;
+}
+
+.method-details h4 {
+  color: var(--text-main);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.method-details p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.method-arrow {
+  margin-left: auto;
+  color: var(--text-muted);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-method-card:hover .method-arrow {
+  color: var(--primary);
+  transform: translateX(5px);
+}
+
+.premium-glass {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.form-header {
+  margin-bottom: 30px;
+}
+
+.form-header h3 {
+  font-size: 1.5rem;
+  color: var(--text-main);
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.form-header p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.modern-input {
+  position: relative;
+  width: 100%;
+}
+
+.modern-input input,
+.modern-input textarea {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.modern-input textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.modern-input label {
+  position: absolute;
+  left: 20px;
+  top: 16px;
+  color: var(--text-muted);
+  font-size: 1rem;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+
+.modern-input input:focus,
+.modern-input textarea:focus,
+.modern-input input:not(:placeholder-shown),
+.modern-input textarea:not(:placeholder-shown) {
+  border-color: rgba(0, 162, 255, 0.5);
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.modern-input input:focus ~ label,
+.modern-input textarea:focus ~ label,
+.modern-input input:not(:placeholder-shown) ~ label,
+.modern-input textarea:not(:placeholder-shown) ~ label {
+  top: -10px;
+  left: 15px;
+  font-size: 0.8rem;
+  color: var(--primary);
+  background: var(--bg-darker);
+  padding: 0 8px;
+  border-radius: 4px;
+}
+
+.input-border {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+  border-radius: 0 0 12px 12px;
+}
+
+.modern-input input:focus ~ .input-border,
+.modern-input textarea:focus ~ .input-border {
+  width: 100%;
+}
+
+.premium-btn {
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+.premium-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px var(--primary-glow);
+}
+
+@media (max-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .contact-info .text-left {
+    text-align: center;
+  }
+  
+  .contact-subtitle {
+    margin: 0 auto 30px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 70px 0;
+  }
+  
+  .premium-glass {
+    padding: 30px 20px;
+  }
+  
+  .contact-method-card {
+    padding: 16px;
+  }
+}
